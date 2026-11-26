@@ -424,10 +424,13 @@ function dibujarHilos() {
     }).join("")}
   </defs>`;
   /* Máscara: las líneas se cortan donde pasan sobre textos sin fondo (títulos y conclusión) */
-  const huecos = [...capaNodos.querySelectorAll(".n-titulo, .n-conclusion")].map(el => {
-    const p = 22;
-    return `<rect x="${el.offsetLeft - p}" y="${el.offsetTop - p}" width="${el.offsetWidth + p * 2}" height="${el.offsetHeight + p * 2}" rx="28" fill="black"/>`;
-  }).join("");
+  /* hueco con borde difuminado: varias capas de gris, así la línea se desvanece en lugar de cortarse */
+  const capasHueco = [[90, "#e6e6e6"], [70, "#b3b3b3"], [52, "#7a7a7a"], [36, "#3d3d3d"], [22, "#000"]];
+  const huecos = [...capaNodos.querySelectorAll(".n-titulo, .n-conclusion")].map(el =>
+    capasHueco.map(([p, gris]) =>
+      `<rect x="${el.offsetLeft - p}" y="${el.offsetTop - p}" width="${el.offsetWidth + p * 2}" height="${el.offsetHeight + p * 2}" rx="${28 + p}" fill="${gris}"/>`
+    ).join("")
+  ).join("");
   svgHilos.querySelector("defs").insertAdjacentHTML("beforeend",
     `<mask id="sinTexto" maskUnits="userSpaceOnUse" x="0" y="0" width="${MUNDO_W}" height="${MUNDO_H}">
        <rect x="0" y="0" width="${MUNDO_W}" height="${MUNDO_H}" fill="white"/>${huecos}

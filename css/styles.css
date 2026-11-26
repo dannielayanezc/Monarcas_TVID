@@ -535,7 +535,7 @@ body.abierto main { opacity: 0; transition: none; }   /* sin doble mariposa */
 /* Tarjetas y líneas en capas propias: durante el viaje se ocultan un momento */
 .nodos, .hilos { transition: opacity .3s ease; }
 .tablero.viajando .nodos, .tablero.viajando .hilos { opacity: 0; transition: opacity .25s ease; }
-.tablero.llegando .nodos, .tablero.llegando .hilos { transition: opacity .55s ease; }
+.tablero.llegando .nodos, .tablero.llegando .hilos { transition: opacity .9s ease; }
 
 .viaje-linea { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 3; pointer-events: none; }
 
@@ -726,3 +726,19 @@ body.abierto .fondo *, body.abierto main * { animation-play-state: paused !impor
 .desliza::-webkit-scrollbar { display: none; }
 .marco { position: relative; width: 100%; overflow: clip; }
 .siguiente { animation: none !important; }
+
+/* ---------- Aparición suave al cargar (como una presentación) ---------- */
+@keyframes aparecer { from { opacity: 0; } }
+.fondo        { animation: aparecer 1.4s ease both; }
+.intro h1     { animation: aparecer 1.2s ease .3s backwards; }
+.creditos     { animation: aparecer 1.2s ease .5s backwards; }
+.lead         { animation: aparecer 1.2s ease .6s backwards; }
+.mariposa-wrap{ animation: aparecer 1.6s ease .9s backwards; }
+#polen        { animation: aparecer 2s ease 1.2s backwards; }
+.intro .pista { animation: aparecer 1.2s ease 1.6s backwards, latido 2.8s ease-in-out 2.8s infinite; }
+
+/* Al entrar a una sección, el tablero aparece con un fundido más pausado */
+.tablero.abierto { transition: opacity .8s ease, visibility 0s; }
+@media (prefers-reduced-motion: reduce) {
+  .fondo, .intro h1, .creditos, .lead, .mariposa-wrap, #polen, .intro .pista { animation: none; }
+}
