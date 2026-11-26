@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voces del Santuario</title>
+<link rel="stylesheet" href="https://use.typekit.net/jtp2kuz.css">
+<link rel="stylesheet" href="css/styles_v1.css">
+</head>
+<body>
+
+<!-- Fondo: luces en movimiento, rayos de sol y bosque difuminado -->
+<div class="fondo" aria-hidden="true">
+  <div class="base"></div>
+  <div class="luz luz-1"></div>
+  <div class="luz luz-2"></div>
+  <div class="luz luz-3"></div>
+  <div class="luz luz-4"></div>
+  <div class="luz luz-5"></div>
+  <div class="arboles"></div>
+  <div class="rayos"></div>
+  <div class="velo"></div>
+</div>
+
+<!-- Partículas tipo polen / estrellas -->
+<canvas id="polen" aria-hidden="true"></canvas>
+
+<main>
+  <header class="intro">
+    <h1>Voces del Santuario</h1>
+    <p class="creditos">
+      <span>Yañez Cruz María Fernanda Daniela</span>
+      <span>Torres Cortés Valeria Lorena</span>
+    </p>
+    <p class="lead">Una experiencia interactiva que visibiliza la labor de los activistas y defensores del hábitat de la mariposa monarca en México, dando voz a sus historias, su lucha y los riesgos que enfrentan al proteger uno de los ecosistemas más importantes para esta especie.</p>
+    <p class="pista">Toca cada ala de la mariposa para descubrir más</p>
+  </header>
+
+  <!-- Escenario: cuatro cuadrantes, uno por ala, con la mariposa al centro -->
+  <section class="escenario" aria-label="Cuatro historias del santuario">
+    <!-- script.js crea los cuadrantes a partir de los datos -->
+    <div class="cuadrantes"></div>
+
+    <div class="mariposa-wrap" aria-hidden="true">
+      <div class="zoom">
+        <div class="mariposa">
+          <div class="mitad izq"></div>
+          <div class="mitad der"></div>
+          <!-- Puntos de color de cada ala (se mueven con la mariposa) -->
+          <div class="puntos"></div>
+        </div>
+      </div>
+      <!-- Zonas para tocar cada ala: fijas, no se mueven con el zoom -->
+      <svg class="zonas" viewBox="0 0 1400 727" aria-hidden="true"></svg>
+    </div>
+  </section>
+</main>
+
+<!-- Vista ampliada de cada historia -->
+<section class="detalle" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="det-titulo">
+  <div class="det-fondo"></div>
+
+  <div class="det-imagen" aria-hidden="true">
+    <div class="det-ala"></div>
+  </div>
+
+  <div class="det-contenido">
+    <p class="det-eyebrow"></p>
+    <h2 id="det-titulo" class="det-titulo"></h2>
+    <p class="det-desc"></p>
+
+    <div class="det-cifra">
+      <strong class="cifra"></strong>
+      <span class="cifra-cap"></span>
+    </div>
+
+    <p class="det-scroll-hint">Desliza para seguir la historia ↓</p>
+    <ol class="det-recorrido"></ol>
+    <div class="det-extra"></div>
+  </div>
+
+  <div class="det-controles">
+    <button class="btn circ prev" aria-label="Historia anterior">←</button>
+    <button class="btn circ next" aria-label="Historia siguiente">→</button>
+  </div>
+  <button class="cerrar" aria-label="Volver a la mariposa">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M14 10l6-6M20 4v5M20 4h-5M10 14l-6 6M4 20v-5M4 20h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <!-- Foto ampliada -->
+  <div class="visor" hidden role="dialog" aria-label="Foto ampliada">
+    <button class="visor-btn visor-prev" type="button" aria-label="Foto anterior">←</button>
+    <figure>
+      <img alt="">
+      <figcaption><span class="visor-cap"></span><span class="visor-num"></span></figcaption>
+    </figure>
+    <button class="visor-btn visor-next" type="button" aria-label="Foto siguiente">→</button>
+    <button class="visor-cerrar" type="button" aria-label="Cerrar foto">×</button>
+  </div>
+</section>
+
+<script src="js/script_v1.js"></script>
+</body>
+</html>
