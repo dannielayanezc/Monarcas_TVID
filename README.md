@@ -13,8 +13,9 @@ version-1.html    Primera versión: fichas por ala
 css/              Estilos de cada versión
 js/               Interacción de cada versión
 img/              Mariposa, fondo del bosque y fotografías de cada sección
+audio/            Música de fondo (monarch.mp3)
 ```
 
 ## Ver en local
 
-Abre `index.html` en el navegador. Las tipografías (Ogg y Myriad) se cargan desde Adobe Fonts, por lo que se necesita conexión a internet.
+Abre `index.html` en el navegador. Las tipografías (Ogg y Myriad) se cargan desde Adobe Fonts, por lo que se necesita conexión a internet. La música empieza con el primer clic (los navegadores no permiten reproducir audio antes) y se puede silenciar con el botón de abajo a la izquierda.

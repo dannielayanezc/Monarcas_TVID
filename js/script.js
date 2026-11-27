@@ -25,9 +25,9 @@ const HISTORIAS = [
     datos: [
       { t: "Ingeniero agrónomo por la Universidad Autónoma Chapingo.", img: "img/1.jpg", cap: "Universidad Autónoma Chapingo" },
       { t: "Protegía el santuario El Rosario, en Michoacán.", img: "img/13.jpg", cap: "Santuario El Rosario, Michoacán" },
-      { t: "<b>13 ene 2020.</b> Es visto por última vez en una celebración en El Soldado.", img: "img/homero.jpg", cap: "Homero Gómez González" },
+      { t: "<b>13 de enero de 2020.</b> Es visto por última vez en una celebración en El Soldado.", img: "img/homero.jpg", cap: "Homero Gómez González" },
       { t: "Su esposa recibe una llamada de extorsión: le piden <b>$50,000</b> para la mañana siguiente.", img: "img/15.jpg", cap: "Llamada de extorsión" },
-      { t: "<b>29 ene 2020.</b> Tras días de búsqueda con la comunidad, encuentran su cuerpo en un depósito de agua agrícola.", img: "img/6.jpg", cap: "29 de enero de 2020" },
+      { t: "<b>29 de enero de 2020.</b> Tras días de búsqueda con la comunidad, encuentran su cuerpo en un depósito de agua agrícola.", img: "img/6.jpg", cap: "29 de enero de 2020" },
       { t: "Lo despiden en el santuario. El expediente sigue abierto y nunca fue archivado.", img: "img/2.jpg", cap: "Su despedida" },
       { t: "<b>No es un caso aislado:</b> Raúl Hernández, guía del santuario, fue hallado sin vida tres días después.", img: "img/7.jpg", cap: "Raúl Hernández" }
     ],
@@ -87,7 +87,7 @@ const HISTORIAS = [
     desc: "Mientras más se cuentan estas historias, más se difunde el mensaje de que sus luchas no son en vano y no serán olvidadas.",
     cifra: "2024", cifraCap: "año en que se estrena «El guardián de las monarcas» en Netflix",
     datos: [
-      { t: "<b>9 may 2024.</b> Estreno del documental sobre la vida y la lucha de Homero.", img: "img/20.jpg", cap: "Tráiler oficial" },
+      { t: "<b>9 de mayo de 2024.</b> Estreno del documental sobre la vida y la lucha de Homero.", img: "img/20.jpg", cap: "Tráiler oficial" },
       { t: "Lo escribe y dirige <b>Emiliano Ruprah</b>.", img: "img/5.jpg", cap: "Emiliano Ruprah" },
       { t: "A partir del documental, muchas personas plantan <b>algodoncillo</b> en sus casas y jardines.", img: "img/12.jpg", cap: "Algodoncillo" },
       { t: "Así nacen <b>más monarcas</b>.", img: "img/21.jpg", cap: "Nacimiento de una monarca" },
@@ -252,13 +252,13 @@ const NODOS = {
       t: "Se enfrentó a la <b>tala ilegal</b>, que amenazaba el hábitat de las monarcas, y logró frenarla en distintas zonas boscosas." },
     { id: "turismo", tipo: "nota", x: 1200, y: 470, w: 280,
       t: "Promovió el <b>turismo como una alternativa económica</b> para conservar el bosque y apoyar a su comunidad." },
-    { id: "d13", tipo: "nota", x: 40, y: 960, w: 420, fecha: "13 ene 2020",
+    { id: "d13", tipo: "nota", x: 40, y: 960, w: 420, fecha: "13 de enero de 2020",
       t: "Es visto por última vez en una celebración en El Soldado." },
     { id: "ext", tipo: "foto", x: 560, y: 960, w: 280, img: "img/15.jpg", cap: "Llamada de extorsión",
       t: "Su esposa recibe una llamada de extorsión: le piden <b>$50,000</b> para la mañana siguiente." },
     { id: "dias", tipo: "cifra", x: 880, y: 1060, w: 280 },
     { id: "d29", tipo: "foto", x: 1200, y: 960, w: 280, img: "img/6.jpg", cap: "29 de enero de 2020",
-      t: "<b>29 ene 2020.</b> Tras días de búsqueda con la comunidad, encuentran su cuerpo en un depósito de agua agrícola." },
+      t: "<b>29 de enero de 2020.</b> Tras días de búsqueda con la comunidad, encuentran su cuerpo en un depósito de agua agrícola." },
     { id: "desp", tipo: "foto", x: 880, y: 1400, w: 280, img: "img/2.jpg", cap: "Su despedida",
       t: "Lo despiden en el santuario. La Fiscalía concluyó que su muerte fue <b>accidental</b>; el expediente sigue abierto." },
     { id: "raul", tipo: "foto", x: 560, y: 1400, w: 280, img: "img/7.jpg", cap: "Raúl Hernández",
@@ -280,7 +280,7 @@ const NODOS = {
       t: "Considera que durante la gestión del fiscal <b>Adrián López Solís</b> no hubo interés en profundizar: el expediente quedó sin avances." },
     { id: "silv", tipo: "nota", x: 1200, y: 470, w: 280,
       t: "Pidió citar a declarar al exgobernador <b>Silvano Aureoles Conejo</b>, hoy prófugo de la justicia por delitos relacionados con lavado de dinero, malversación de recursos y presuntos nexos con la delincuencia organizada." },
-    { id: "doc", tipo: "foto", x: 470, y: 960, w: 560, alto: 299, pos: "center center", img: "img/20.jpg", cap: "El guardián de las monarcas",
+    { id: "doc", tipo: "foto", x: 470, y: 960, w: 560, alto: 299, pos: "center center", link: "https://www.youtube.com/watch?v=JbNpqCIFugU", img: "img/20.jpg", cap: "El guardián de las monarcas",
       t: "La mayoría de las entrevistas del documental son de él." }
   ],
   ll: [
@@ -311,13 +311,13 @@ const NODOS = {
       t: "Reúne <b>testimonios de quienes lo conocieron y participaron en la investigación</b>." },
     { id: "intereses", tipo: "nota", x: 1200, y: 40, w: 280,
       t: "Explora los <b>intereses que amenazan al bosque y a quienes lo protegen</b>." },
-    { id: "trailer", tipo: "foto", x: 40, y: 470, w: 420, alto: 260, img: "img/20.jpg", cap: "Tráiler oficial",
-      t: "<b>9 may 2024.</b> Se estrena en Netflix <b>«El guardián de las monarcas»</b>." },
+    { id: "trailer", tipo: "foto", x: 40, y: 470, w: 420, alto: 221, pos: "center center", link: "https://www.youtube.com/watch?v=JbNpqCIFugU", img: "img/20.jpg", cap: "Tráiler oficial",
+      t: "<b>9 de mayo de 2024.</b> Se estrena en Netflix <b>«El guardián de las monarcas»</b>." },
     { id: "negl", tipo: "nota", x: 560, y: 470, w: 280,
       t: "El documental exhibe las <b>negligencias de las autoridades</b>." },
-    { id: "m13", tipo: "nota", x: 880, y: 470, w: 280, fecha: "13 may 2024",
+    { id: "m13", tipo: "nota", x: 880, y: 470, w: 280, fecha: "13 de mayo de 2024",
       t: "El gobernador <b>Alfredo Ramírez Bedolla</b> pide reabrir la investigación y esclarecer su muerte." },
-    { id: "m22", tipo: "nota", x: 1200, y: 470, w: 280, fecha: "22 may 2024",
+    { id: "m22", tipo: "nota", x: 1200, y: 470, w: 280, fecha: "22 de mayo de 2024",
       t: "La Fiscalía aclara que la investigación <b>nunca se había cerrado ni archivado</b>." },
     { id: "react", tipo: "nota", x: 1200, y: 770, w: 280,
       t: "La Fiscalía informa que ordenó <b>reactivar las investigaciones y revisar la información del documental</b>." },
@@ -386,6 +386,14 @@ function htmlNodo(sec, n) {
     case "cifra":
       return `<div class="n-cifra"><strong>${h.cifra}</strong><span>${sinViuda(h.cifraCap)}</span></div>`;
     case "foto":
+      if (n.link) {
+        /* imagen que abre el tráiler en YouTube */
+        return `<a class="video" href="${n.link}" target="_blank" rel="noopener" aria-label="Ver el tráiler en YouTube (se abre en otra pestaña)" style="height:${n.alto || 190}px">
+          <img src="${n.img}" alt="${n.cap}" style="object-position:${n.pos || "center 30%"}">
+          <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+          <span class="video-txt">Ver tráiler en YouTube</span>
+        </a><p>${sinViuda(n.t)}</p>`;
+      }
       return `${foto(n.img, n.cap, n.alto, n.pos)}<p>${sinViuda(n.t)}</p>`;
     case "nota":
       return `${n.fecha ? `<strong class="n-fecha">${n.fecha}</strong>` : ""}${n.cifra ? `<strong class="n-fecha">${n.cifra}</strong>` : ""}<p>${sinViuda(n.t)}</p>`;
@@ -979,4 +987,49 @@ if (document.fonts && document.fonts.ready) document.fonts.ready.then(ajustarTod
   window.addEventListener("resize", medir);
   medir();
   dibujar();
+})();
+
+/* =========================================================
+   Música de fondo (monarch.mp3)
+   Los navegadores no dejan sonar audio hasta que la persona
+   interactúa: empieza con el primer clic o tecla, con un fundido suave.
+   ========================================================= */
+(function musicaDeFondo() {
+  const musica = document.getElementById("musica");
+  const btn = document.querySelector(".sonido");
+  if (!musica || !btn) return;
+  const VOLUMEN = 0.45;
+  let activo = true, sonando = false, tFade;
+
+  function fundido(destino, fin) {
+    clearInterval(tFade);
+    tFade = setInterval(() => {
+      const v = musica.volume + (destino > musica.volume ? 0.03 : -0.03);
+      if ((destino > musica.volume && v >= destino) || (destino <= musica.volume && v <= destino)) {
+        musica.volume = Math.max(0, Math.min(1, destino)); clearInterval(tFade); if (fin) fin();
+      } else musica.volume = Math.max(0, Math.min(1, v));
+    }, 60);
+  }
+  function marcar() {
+    btn.classList.toggle("apagado", !activo);
+    btn.setAttribute("aria-label", activo ? "Silenciar música" : "Activar música");
+    btn.setAttribute("aria-pressed", String(!activo));
+  }
+  function tocar() {
+    if (!activo || sonando) return;
+    musica.volume = 0;
+    const p = musica.play();
+    if (p && p.then) p.then(() => { sonando = true; fundido(VOLUMEN); }).catch(() => {});
+  }
+  ["pointerdown", "keydown", "touchstart"].forEach(ev => window.addEventListener(ev, tocar, { passive: true }));
+  btn.addEventListener("pointerdown", e => e.stopPropagation());
+  btn.addEventListener("click", e => {
+    e.stopPropagation();
+    activo = !activo;
+    marcar();
+    if (activo) { sonando = false; tocar(); }
+    else fundido(0, () => { musica.pause(); sonando = false; });
+  });
+  marcar();
+  tocar();   /* por si el navegador permite reproducir de inmediato */
 })();

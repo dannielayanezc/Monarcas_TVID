@@ -24,9 +24,9 @@ const HISTORIAS = [
     datos: [
       { t: "Ingeniero agrónomo por la Universidad Autónoma Chapingo.", img: "img/1.jpg", cap: "Universidad Autónoma Chapingo" },
       { t: "Protegía el santuario El Rosario, en Michoacán.", img: "img/13.jpg", cap: "Santuario El Rosario, Michoacán" },
-      { t: "<b>13 ene 2020.</b> Es visto por última vez en una celebración en El Soldado.", img: "img/homero.jpg", cap: "Homero Gómez González" },
+      { t: "<b>13 de enero de 2020.</b> Es visto por última vez en una celebración en El Soldado.", img: "img/homero.jpg", cap: "Homero Gómez González" },
       { t: "Su esposa recibe una llamada de extorsión: le piden <b>$50,000</b> para la mañana siguiente.", img: "img/15.jpg", cap: "Llamada de extorsión" },
-      { t: "<b>29 ene 2020.</b> Tras días de búsqueda con la comunidad, encuentran su cuerpo en un depósito de agua agrícola.", img: "img/6.jpg", cap: "29 de enero de 2020" },
+      { t: "<b>29 de enero de 2020.</b> Tras días de búsqueda con la comunidad, encuentran su cuerpo en un depósito de agua agrícola.", img: "img/6.jpg", cap: "29 de enero de 2020" },
       { t: "Lo despiden en el santuario. El expediente sigue abierto y nunca fue archivado.", img: "img/2.jpg", cap: "Su despedida" },
       { t: "<b>No es un caso aislado:</b> Raúl Hernández, guía del santuario, fue hallado sin vida tres días después.", img: "img/7.jpg", cap: "Raúl Hernández" }
     ],
@@ -86,7 +86,7 @@ const HISTORIAS = [
     desc: "Mientras más se cuentan estas historias, más se difunde el mensaje de que sus luchas no son en vano y no serán olvidadas.",
     cifra: "2024", cifraCap: "año en que se estrena «El guardián de las monarcas» en Netflix",
     datos: [
-      { t: "<b>9 may 2024.</b> Estreno del documental sobre la vida y la lucha de Homero.", img: "img/20.jpg", cap: "Tráiler oficial" },
+      { t: "<b>9 de mayo de 2024.</b> Estreno del documental sobre la vida y la lucha de Homero.", img: "img/20.jpg", cap: "Tráiler oficial" },
       { t: "Lo escribe y dirige <b>Emiliano Ruprah</b>.", img: "img/5.jpg", cap: "Emiliano Ruprah" },
       { t: "A partir del documental, muchas personas plantan <b>algodoncillo</b> en sus casas y jardines.", img: "img/12.jpg", cap: "Algodoncillo" },
       { t: "Así nacen <b>más monarcas</b>.", img: "img/21.jpg", cap: "Nacimiento de una monarca" },
