@@ -218,13 +218,14 @@ function ajustarTextos() {
    ========================================================= */
 const MUNDO_W = 5600;
 const MUNDO_H = 2900;
+const ALTO_TOTAL = 4400;   /* el contenido puede bajar más allá de la mariposa */
 
 /* Posición de cada sección dentro de la mariposa gigante */
 const REGION = {
   ul: { x: 300,  y: 100 },
   ur: { x: 3800, y: 100 },
-  ll: { x: 1150, y: 1450 },
-  lr: { x: 2950, y: 1450 }
+  ll: { x: 1150, y: 1950 },
+  lr: { x: 2950, y: 1950 }
 };
 const REGION_W = 1500;
 const ARRIBA = 84;      /* espacio para la barra superior */
@@ -237,21 +238,30 @@ const ARRIBA = 84;      /* espacio para la barra superior */
 const NODOS = {
   ul: [
     { id: "titulo", tipo: "titulo", x: 40, y: 40, w: 460 },
-    { id: "homero", tipo: "foto", x: 40, y: 470, w: 420, alto: 280, img: "img/homero.jpg", cap: "Homero Gómez González",
-      t: "Logró frenar la <b>tala ilegal</b> en distintas zonas boscosas, a pesar de las amenazas que recibió para detenerse." },
-    { id: "chap", tipo: "foto", x: 560, y: 40, w: 280, img: "img/1.jpg", cap: "Universidad Autónoma Chapingo",
+    { id: "ocampo", tipo: "nota", x: 560, y: 40, w: 280,
+      t: "<b>Originario de Ocampo, Michoacán</b>, creció cerca de los bosques que después defendería." },
+    { id: "chap", tipo: "foto", x: 880, y: 40, w: 280, img: "img/1.jpg", cap: "Universidad Autónoma Chapingo",
       t: "Ingeniero agrónomo por la <b>Universidad Autónoma Chapingo</b>." },
-    { id: "ros", tipo: "foto", x: 560, y: 470, w: 280, img: "img/13.jpg", cap: "Santuario El Rosario, Michoacán",
-      t: "Protegía el santuario <b>El Rosario</b>, en Michoacán." },
-    { id: "d13", tipo: "nota", x: 880, y: 40, w: 280, fecha: "13 ene 2020",
+    { id: "ros", tipo: "foto", x: 1200, y: 40, w: 280, img: "img/13.jpg", cap: "Santuario El Rosario, Michoacán",
+      t: "Fue <b>administrador y promotor del santuario El Rosario</b>, refugio invernal de la mariposa monarca." },
+    { id: "homero", tipo: "foto", x: 40, y: 470, w: 420, alto: 280, img: "img/homero.jpg", cap: "Homero Gómez González",
+      t: "Fue conocido como <b>«el guardián de las monarcas»</b> por su trabajo de conservación." },
+    { id: "refo", tipo: "nota", x: 560, y: 470, w: 280,
+      t: "Impulsó <b>campañas de reforestación y brigadas de guardabosques</b> para proteger el bosque." },
+    { id: "tala", tipo: "nota", x: 880, y: 470, w: 280,
+      t: "Se enfrentó a la <b>tala ilegal</b>, que amenazaba el hábitat de las monarcas, y logró frenarla en distintas zonas boscosas." },
+    { id: "turismo", tipo: "nota", x: 1200, y: 470, w: 280,
+      t: "Promovió el <b>turismo como una alternativa económica</b> para conservar el bosque y apoyar a su comunidad." },
+    { id: "d13", tipo: "nota", x: 880, y: 900, w: 280, fecha: "13 ene 2020",
       t: "Es visto por última vez en una celebración en El Soldado." },
-    { id: "ext", tipo: "foto", x: 1200, y: 40, w: 280, img: "img/15.jpg", cap: "Llamada de extorsión",
+    { id: "ext", tipo: "foto", x: 1200, y: 900, w: 280, img: "img/15.jpg", cap: "Llamada de extorsión",
       t: "Su esposa recibe una llamada de extorsión: le piden <b>$50,000</b> para la mañana siguiente." },
-    { id: "d29", tipo: "foto", x: 880, y: 470, w: 280, img: "img/6.jpg", cap: "29 de enero de 2020",
+    { id: "dias", tipo: "cifra", x: 880, y: 1150, w: 280 },
+    { id: "d29", tipo: "foto", x: 880, y: 1380, w: 280, img: "img/6.jpg", cap: "29 de enero de 2020",
       t: "<b>29 ene 2020.</b> Tras días de búsqueda con la comunidad, encuentran su cuerpo en un depósito de agua agrícola." },
-    { id: "desp", tipo: "foto", x: 1200, y: 470, w: 280, img: "img/2.jpg", cap: "Su despedida",
+    { id: "desp", tipo: "foto", x: 1200, y: 1380, w: 280, img: "img/2.jpg", cap: "Su despedida",
       t: "Lo despiden en el santuario. La Fiscalía concluyó que su muerte fue <b>accidental</b>; el expediente sigue abierto." },
-    { id: "raul", tipo: "foto", x: 560, y: 900, w: 280, img: "img/7.jpg", cap: "Raúl Hernández",
+    { id: "raul", tipo: "foto", x: 560, y: 1380, w: 280, img: "img/7.jpg", cap: "Raúl Hernández",
       t: "<b>No es un caso aislado:</b> Raúl Hernández, guía del santuario, fue hallado sin vida tres días después." }
   ],
   ur: [
@@ -295,19 +305,29 @@ const NODOS = {
   ],
   lr: [
     { id: "titulo", tipo: "titulo", x: 40, y: 40, w: 460 },
+    { id: "emi", tipo: "foto", x: 560, y: 40, w: 280, img: "img/5.jpg", cap: "Emiliano Ruprah de Fina",
+      t: "Dirigido por <b>Emiliano Ruprah de Fina</b>, reconstruye la vida y la desaparición de Homero." },
+    { id: "testim", tipo: "nota", x: 880, y: 40, w: 280,
+      t: "Reúne <b>testimonios de quienes lo conocieron y participaron en la investigación</b>." },
+    { id: "intereses", tipo: "nota", x: 1200, y: 40, w: 280,
+      t: "Explora los <b>intereses que amenazan al bosque y a quienes lo protegen</b>." },
     { id: "trailer", tipo: "foto", x: 40, y: 470, w: 420, alto: 260, img: "img/20.jpg", cap: "Tráiler oficial",
-      t: "<b>9 may 2024.</b> Se estrena en Netflix <b>«El guardián de las monarcas»</b>, sobre la vida y la lucha de Homero." },
-    { id: "emi", tipo: "foto", x: 560, y: 40, w: 280, img: "img/5.jpg", cap: "Emiliano Ruprah",
-      t: "Lo escribe y dirige <b>Emiliano Ruprah</b>." },
-    { id: "negl", tipo: "nota", x: 880, y: 40, w: 280,
+      t: "<b>9 may 2024.</b> Se estrena en Netflix <b>«El guardián de las monarcas»</b>." },
+    { id: "negl", tipo: "nota", x: 560, y: 470, w: 280,
       t: "El documental exhibe las <b>negligencias de las autoridades</b>." },
-    { id: "algo", tipo: "foto", x: 560, y: 470, w: 280, img: "img/12.jpg", cap: "Algodoncillo",
+    { id: "m13", tipo: "nota", x: 880, y: 470, w: 280, fecha: "13 may 2024",
+      t: "El gobernador <b>Alfredo Ramírez Bedolla</b> pide reabrir la investigación y esclarecer su muerte." },
+    { id: "m22", tipo: "nota", x: 1200, y: 470, w: 280, fecha: "22 may 2024",
+      t: "La Fiscalía aclara que la investigación <b>nunca se había cerrado ni archivado</b>." },
+    { id: "react", tipo: "nota", x: 1200, y: 770, w: 280,
+      t: "La Fiscalía informa que ordenó <b>reactivar las investigaciones y revisar la información del documental</b>." },
+    { id: "algo", tipo: "foto", x: 560, y: 1080, w: 280, img: "img/12.jpg", cap: "Algodoncillo",
       t: "A partir del documental, muchas personas plantan <b>algodoncillo</b> en sus casas y jardines." },
-    { id: "nacen", tipo: "foto", x: 880, y: 470, w: 280, img: "img/21.jpg", cap: "Nacimiento de una monarca",
+    { id: "nacen", tipo: "foto", x: 880, y: 1080, w: 280, img: "img/21.jpg", cap: "Nacimiento de una monarca",
       t: "Así nacen <b>más monarcas</b>." },
-    { id: "mich", tipo: "foto", x: 1200, y: 470, w: 280, img: "img/24.jpg", cap: "Rumbo a Michoacán",
+    { id: "mich", tipo: "foto", x: 1200, y: 1080, w: 280, img: "img/24.jpg", cap: "Rumbo a Michoacán",
       t: "Que luego vuelan hacia <b>Michoacán</b>." },
-    { id: "concl", tipo: "conclusion", x: 560, y: 880, w: 920,
+    { id: "concl", tipo: "conclusion", x: 560, y: 1500, w: 920,
       t: "No son solo números: son personas con historias grandes, profundas y difíciles detrás." }
   ]
 };
@@ -322,10 +342,10 @@ const ISIDRO = {
 
 /* Conexiones dentro de cada sección */
 const HILOS = {
-  ul: [["homero","chap"],["homero","ros"],["homero","d13"],["homero","raul"],["d13","ext"],["ext","d29"],["d29","desp"]],
+  ul: [["homero","ocampo"],["ocampo","chap"],["chap","ros"],["homero","refo"],["refo","tala"],["tala","turismo"],["ros","turismo"],["tala","d13"],["d13","ext"],["d13","dias"],["dias","d29"],["ext","d29"],["d29","desp"],["d29","raul"]],
   ur: [["infancia","jr"],["jr","congreso"],["congreso","rechazo"],["congreso","fiscal"],["fiscal","silv"],["jr","conj"],["silv","doc"]],
   ll: [["factores","narco"],["narco","agua"],["agua","tala"],["factores","min"],["factores","gob"],["gob","impun"],["factores","pest"],["tala","isidro"]],
-  lr: [["trailer","emi"],["trailer","negl"],["trailer","algo"],["algo","nacen"],["nacen","mich"],["mich","concl"]]
+  lr: [["trailer","emi"],["emi","testim"],["testim","intereses"],["trailer","negl"],["negl","m13"],["m13","m22"],["m22","react"],["trailer","algo"],["algo","nacen"],["nacen","mich"],["mich","concl"]]
 };
 
 /* Conexiones entre secciones: por aquí se viaja de una a otra */
@@ -362,7 +382,9 @@ function htmlNodo(sec, n) {
       return `<p class="n-eyebrow">${h.num} · ${h.eyebrow}</p>
         <h2>${sinViuda(h.titulo)}</h2>
         <p class="n-desc">${sinViuda(h.desc)}</p>
-        <div class="n-cifra"><strong>${h.cifra}</strong><span>${sinViuda(h.cifraCap)}</span></div>`;
+        ${NODOS[sec].some(x => x.tipo === "cifra") ? "" : `<div class="n-cifra"><strong>${h.cifra}</strong><span>${sinViuda(h.cifraCap)}</span></div>`}`;
+    case "cifra":
+      return `<div class="n-cifra"><strong>${h.cifra}</strong><span>${sinViuda(h.cifraCap)}</span></div>`;
     case "foto":
       return `${foto(n.img, n.cap, n.alto, n.pos)}<p>${sinViuda(n.t)}</p>`;
     case "nota":
@@ -403,9 +425,9 @@ ORDEN.forEach(sec => {
 
 /* ---------- Líneas de luz ---------- */
 const NS = "http://www.w3.org/2000/svg";
-svgHilos.setAttribute("viewBox", `0 0 ${MUNDO_W} ${MUNDO_H}`);
+svgHilos.setAttribute("viewBox", `0 0 ${MUNDO_W} ${ALTO_TOTAL}`);
 svgHilos.setAttribute("width", MUNDO_W);
-svgHilos.setAttribute("height", MUNDO_H);
+svgHilos.setAttribute("height", ALTO_TOTAL);
 
 function nodoPorRef(ref) { return capaNodos.querySelector(`[data-ref="${ref}"]`); }
 function centro(el) { return { x: el.offsetLeft + el.offsetWidth / 2, y: el.offsetTop + el.offsetHeight / 2 }; }
@@ -426,14 +448,14 @@ function dibujarHilos() {
   /* Máscara: las líneas se cortan donde pasan sobre textos sin fondo (títulos y conclusión) */
   /* hueco con borde difuminado: varias capas de gris, así la línea se desvanece en lugar de cortarse */
   const capasHueco = [[90, "#e6e6e6"], [70, "#b3b3b3"], [52, "#7a7a7a"], [36, "#3d3d3d"], [22, "#000"]];
-  const huecos = [...capaNodos.querySelectorAll(".n-titulo, .n-conclusion")].map(el =>
+  const huecos = [...capaNodos.querySelectorAll(".n-titulo, .n-conclusion, .n-cifra")].map(el =>
     capasHueco.map(([p, gris]) =>
       `<rect x="${el.offsetLeft - p}" y="${el.offsetTop - p}" width="${el.offsetWidth + p * 2}" height="${el.offsetHeight + p * 2}" rx="${28 + p}" fill="${gris}"/>`
     ).join("")
   ).join("");
   svgHilos.querySelector("defs").insertAdjacentHTML("beforeend",
-    `<mask id="sinTexto" maskUnits="userSpaceOnUse" x="0" y="0" width="${MUNDO_W}" height="${MUNDO_H}">
-       <rect x="0" y="0" width="${MUNDO_W}" height="${MUNDO_H}" fill="white"/>${huecos}
+    `<mask id="sinTexto" maskUnits="userSpaceOnUse" x="0" y="0" width="${MUNDO_W}" height="${ALTO_TOTAL}">
+       <rect x="0" y="0" width="${MUNDO_W}" height="${ALTO_TOTAL}" fill="white"/>${huecos}
      </mask>`);
   const capa = document.createElementNS(NS, "g");
   capa.setAttribute("mask", "url(#sinTexto)");
@@ -497,8 +519,11 @@ function camSeccion(sec) {
 
 function camPanorama() {
   const vw = window.innerWidth, vh = window.innerHeight;
-  const s = Math.min((vw - 40) / MUNDO_W, (vh - 170) / MUNDO_H);
-  return { s, x: (vw - s * MUNDO_W) / 2, y: 76 + (vh - 160 - s * MUNDO_H) / 2 };
+  /* encuadra la mariposa y todo el contenido */
+  let fin = MUNDO_H;
+  capaNodos.querySelectorAll(".nodo").forEach(n => { fin = Math.max(fin, n.offsetTop + n.offsetHeight + 40); });
+  const s = Math.min((vw - 40) / MUNDO_W, (vh - 170) / fin);
+  return { s, x: (vw - s * MUNDO_W) / 2, y: 76 + (vh - 160 - s * fin) / 2 };
 }
 
 /* ---------- Desplazamiento nativo dentro de cada sección ----------

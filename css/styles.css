@@ -742,3 +742,10 @@ body.abierto .fondo *, body.abierto main * { animation-play-state: paused !impor
 @media (prefers-reduced-motion: reduce) {
   .fondo, .intro h1, .creditos, .lead, .mariposa-wrap, #polen, .intro .pista { animation: none; }
 }
+
+/* Cifra como tarjeta propia (entre las dos fechas) */
+.nodo.n-cifra { text-align: center; }
+.nodo.n-cifra .n-cifra { flex-direction: column; align-items: center; gap: 10px; margin-top: 0; }
+.nodo.n-cifra .n-cifra strong { font-size: 66px; text-shadow: 0 4px 24px rgba(0,0,0,.7); }
+.nodo.n-cifra .n-cifra span { font-size: 17px; max-width: 240px; text-shadow: 0 1px 10px rgba(0,0,0,.8); }
+.nodos { height: 4400px !important; }
