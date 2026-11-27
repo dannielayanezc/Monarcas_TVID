@@ -280,7 +280,7 @@ const NODOS = {
       t: "Considera que durante la gestión del fiscal <b>Adrián López Solís</b> no hubo interés en profundizar: el expediente quedó sin avances." },
     { id: "silv", tipo: "nota", x: 1200, y: 470, w: 280,
       t: "Pidió citar a declarar al exgobernador <b>Silvano Aureoles Conejo</b>, hoy prófugo de la justicia por delitos relacionados con lavado de dinero, malversación de recursos y presuntos nexos con la delincuencia organizada." },
-    { id: "doc", tipo: "foto", x: 1200, y: 960, w: 280, img: "img/20.jpg", cap: "El guardián de las monarcas",
+    { id: "doc", tipo: "foto", x: 470, y: 960, w: 560, alto: 299, pos: "center center", img: "img/20.jpg", cap: "El guardián de las monarcas",
       t: "La mayoría de las entrevistas del documental son de él." }
   ],
   ll: [
