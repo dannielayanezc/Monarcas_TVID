@@ -252,16 +252,16 @@ const NODOS = {
       t: "Se enfrentó a la <b>tala ilegal</b>, que amenazaba el hábitat de las monarcas, y logró frenarla en distintas zonas boscosas." },
     { id: "turismo", tipo: "nota", x: 1200, y: 470, w: 280,
       t: "Promovió el <b>turismo como una alternativa económica</b> para conservar el bosque y apoyar a su comunidad." },
-    { id: "d13", tipo: "nota", x: 880, y: 900, w: 280, fecha: "13 ene 2020",
+    { id: "d13", tipo: "nota", x: 40, y: 960, w: 420, fecha: "13 ene 2020",
       t: "Es visto por última vez en una celebración en El Soldado." },
-    { id: "ext", tipo: "foto", x: 1200, y: 900, w: 280, img: "img/15.jpg", cap: "Llamada de extorsión",
+    { id: "ext", tipo: "foto", x: 560, y: 960, w: 280, img: "img/15.jpg", cap: "Llamada de extorsión",
       t: "Su esposa recibe una llamada de extorsión: le piden <b>$50,000</b> para la mañana siguiente." },
-    { id: "dias", tipo: "cifra", x: 880, y: 1150, w: 280 },
-    { id: "d29", tipo: "foto", x: 880, y: 1380, w: 280, img: "img/6.jpg", cap: "29 de enero de 2020",
+    { id: "dias", tipo: "cifra", x: 880, y: 1060, w: 280 },
+    { id: "d29", tipo: "foto", x: 1200, y: 960, w: 280, img: "img/6.jpg", cap: "29 de enero de 2020",
       t: "<b>29 ene 2020.</b> Tras días de búsqueda con la comunidad, encuentran su cuerpo en un depósito de agua agrícola." },
-    { id: "desp", tipo: "foto", x: 1200, y: 1380, w: 280, img: "img/2.jpg", cap: "Su despedida",
+    { id: "desp", tipo: "foto", x: 880, y: 1400, w: 280, img: "img/2.jpg", cap: "Su despedida",
       t: "Lo despiden en el santuario. La Fiscalía concluyó que su muerte fue <b>accidental</b>; el expediente sigue abierto." },
-    { id: "raul", tipo: "foto", x: 560, y: 1380, w: 280, img: "img/7.jpg", cap: "Raúl Hernández",
+    { id: "raul", tipo: "foto", x: 560, y: 1400, w: 280, img: "img/7.jpg", cap: "Raúl Hernández",
       t: "<b>No es un caso aislado:</b> Raúl Hernández, guía del santuario, fue hallado sin vida tres días después." }
   ],
   ur: [
@@ -321,13 +321,13 @@ const NODOS = {
       t: "La Fiscalía aclara que la investigación <b>nunca se había cerrado ni archivado</b>." },
     { id: "react", tipo: "nota", x: 1200, y: 770, w: 280,
       t: "La Fiscalía informa que ordenó <b>reactivar las investigaciones y revisar la información del documental</b>." },
-    { id: "algo", tipo: "foto", x: 560, y: 1080, w: 280, img: "img/12.jpg", cap: "Algodoncillo",
+    { id: "algo", tipo: "foto", x: 300, y: 1080, w: 280, img: "img/12.jpg", cap: "Algodoncillo",
       t: "A partir del documental, muchas personas plantan <b>algodoncillo</b> en sus casas y jardines." },
-    { id: "nacen", tipo: "foto", x: 880, y: 1080, w: 280, img: "img/21.jpg", cap: "Nacimiento de una monarca",
+    { id: "nacen", tipo: "foto", x: 620, y: 1080, w: 280, img: "img/21.jpg", cap: "Nacimiento de una monarca",
       t: "Así nacen <b>más monarcas</b>." },
-    { id: "mich", tipo: "foto", x: 1200, y: 1080, w: 280, img: "img/24.jpg", cap: "Rumbo a Michoacán",
+    { id: "mich", tipo: "foto", x: 940, y: 1080, w: 280, img: "img/24.jpg", cap: "Rumbo a Michoacán",
       t: "Que luego vuelan hacia <b>Michoacán</b>." },
-    { id: "concl", tipo: "conclusion", x: 560, y: 1500, w: 920,
+    { id: "concl", tipo: "conclusion", x: 300, y: 1500, w: 920,
       t: "No son solo números: son personas con historias grandes, profundas y difíciles detrás." }
   ]
 };
@@ -342,7 +342,7 @@ const ISIDRO = {
 
 /* Conexiones dentro de cada sección */
 const HILOS = {
-  ul: [["homero","ocampo"],["ocampo","chap"],["chap","ros"],["homero","refo"],["refo","tala"],["tala","turismo"],["ros","turismo"],["tala","d13"],["d13","ext"],["d13","dias"],["dias","d29"],["ext","d29"],["d29","desp"],["d29","raul"]],
+  ul: [["homero","ocampo"],["ocampo","chap"],["chap","ros"],["homero","refo"],["refo","tala"],["tala","turismo"],["ros","turismo"],["tala","d13"],["d13","ext"],["ext","dias"],["dias","d29"],["d29","desp"],["desp","raul"]],
   ur: [["infancia","jr"],["jr","congreso"],["congreso","rechazo"],["congreso","fiscal"],["fiscal","silv"],["jr","conj"],["silv","doc"]],
   ll: [["factores","narco"],["narco","agua"],["agua","tala"],["factores","min"],["factores","gob"],["gob","impun"],["factores","pest"],["tala","isidro"]],
   lr: [["trailer","emi"],["emi","testim"],["testim","intereses"],["trailer","negl"],["negl","m13"],["m13","m22"],["m22","react"],["trailer","algo"],["algo","nacen"],["nacen","mich"],["mich","concl"]]
